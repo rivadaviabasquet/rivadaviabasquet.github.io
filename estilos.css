@@ -27,7 +27,7 @@ nav a{flex:none;padding:12px;font-weight:600;text-decoration:none}nav a:hover{te
 .banda{padding-block:clamp(48px,7vw,88px)}
 .oscura{background:var(--azul);color:#ffffff}.crema{background:var(--crema)}.naranja{background:var(--naranja)}
 .dos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,6vw,80px);align-items:center}
-.dos p{max-width:46ch;margin-bottom:16px}.eslogan{font:800 clamp(28px,3.6vw,46px)/1.05 var(--titulo);color:var(--azul);margin:0}.pedir .boton{display:inline-block;margin-top:14px}
+.dos p{max-width:46ch;margin-bottom:16px}.eslogan{font:800 clamp(28px,3.6vw,46px)/1.05 var(--titulo);color:var(--azul);margin:0 0 28px}.prenda{width:100%;max-width:520px;height:auto;border-radius:6px;display:block;justify-self:end}
 figure{margin:0}figure img{width:100%;height:auto;border-radius:6px;display:block}figcaption{font-size:14px;margin-top:6px}
 .proximo{display:grid;grid-template-columns:auto 1fr auto;gap:8px 32px;align-items:center;background:var(--naranja);padding:clamp(20px,3vw,36px);border-radius:8px;margin-bottom:12px}
 .proximo time{font:800 clamp(52px,8vw,88px)/.9 var(--titulo)}.proximo h3{font-size:clamp(26px,3.6vw,40px)}
