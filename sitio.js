@@ -46,6 +46,9 @@ const edades = c => c.desde ? `${c.desde} y ${c.hasta} años` : `Hasta ${c.hasta
 $("lista-categorias").innerHTML = DATOS.categorias.map(c =>
   `<article><h3>${esc(c.nombre)}</h3><p><strong>${edades(c)}</strong></p><p>${nacidos(c)}</p><p>${esc(c.dias)}</p><b>${esc(c.hora)}</b></article>`).join("");
 
+$("lista-femenino").innerHTML = DATOS.femenino.map(c =>
+  `<article><h3>${esc(c.nombre)}</h3>${[c.edades && `<strong>${esc(c.edades)}</strong>`, esc(c.dias), c.nota && esc(c.nota)].filter(Boolean).map(x => `<p>${x}</p>`).join("")}<b>${esc(c.hora)}</b></article>`).join("");
+
 if (DATOS.plantel.length) {
   $("plantel").hidden = document.querySelector(".nav-plantel").hidden = false;
   $("lista-plantel").innerHTML = DATOS.plantel.map(j => `<li><b>${esc(j.numero)}</b>${esc(j.nombre)}<br>${esc(j.puesto)}</li>`).join("");

@@ -45,6 +45,16 @@ const DATOS = {
     { nombre: "Minis", desde: 11, hasta: 12, dias: "Martes, jueves y viernes", hora: "18:30 a 19:45" },
   ],
 
+  // Femenino. "nota" es opcional y sale debajo de los días.
+  femenino: [
+    { nombre: "Piojitos mixto", edades: "4 a 6 años", dias: "Lunes, miércoles y viernes", hora: "17:50 a 18:30" },
+    { nombre: "Pre mini", edades: "6 a 9 años", dias: "Lunes, miércoles y viernes", nota: "Horario de la primera semana", hora: "18:00 a 19:00" },
+    { nombre: "Mini", edades: "10 a 11 años", dias: "Lunes, miércoles y viernes", nota: "Horario de la primera semana", hora: "18:00 a 19:00" },
+    { nombre: "U13", edades: "12 a 13 años", dias: "Martes, jueves y viernes", hora: "18:30 a 19:30" },
+    { nombre: "U15", dias: "Martes, jueves y viernes", hora: "19:30 a 20:30" },
+    { nombre: "U17", dias: "Martes, jueves y viernes", hora: "20:30 a 21:30" },
+  ],
+
   // Con jugadores cargados aparece la sección Plantel. Ejemplo:
   // { numero: 7, nombre: "Nombre Apellido", puesto: "Base" },
   plantel: [],
