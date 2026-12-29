@@ -36,7 +36,7 @@ $("tablero").innerHTML = [["Rivadavia", ultimo.nosotros], [ultimo.rival, ultimo.
 $("resultados").innerHTML = anteriores.map(p => `<div class="fila"><span>${esc(p.instancia)}</span><b>${esc(p.rival)}</b><span>${marcador(p)}, ${cancha(p)}</span></div>`).join("");
 
 $("lista-titulos").innerHTML = DATOS.titulos.map(t =>
-  `<li${t.torneos.length > 3 ? ' class="ancho"' : ""}><b>${esc(t.anio)}</b><p>${t.torneos.map(n => `<span${n === "Anual" ? ' class="anual"' : ""}>${esc(n)}</span>`).join("")}</p></li>`).join("");
+  `<li><b>${esc(t.anio)}</b><p>${t.torneos.map(n => `<span${n === "Anual" ? ' class="anual"' : ""}>${esc(n)}</span>`).join("")}</p></li>`).join("");
 
 const [mes, anio] = new Intl.DateTimeFormat("en-US", { ...zona, month: "numeric", year: "numeric" }).format(new Date()).split("/").map(Number);
 const temporada = mes === 12 ? anio + 1 : anio;

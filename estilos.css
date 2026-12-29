@@ -33,18 +33,18 @@ nav a{flex:none;padding:12px;font-weight:600;text-decoration:none}nav a:hover{te
 .fila{display:grid;grid-template-columns:210px 1fr auto;gap:4px 24px;padding:16px 4px;border-bottom:1px solid #d3ddef}.fila b{font-size:19px}
 .bajada{margin:-12px 0 24px}
 .nota{margin-top:20px;font-size:15px;color:#3d5075}
-.oscura .fila{border-color:#4d82d2}#resultados{margin-top:36px}.nacional{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 48px;margin-top:36px;font-size:19px;font-weight:500}
+.oscura .fila{border-color:#4d82d2}#resultados{margin-top:36px}.nacional{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 48px;margin-top:20px;font-size:17px}
 .tablero{display:grid;grid-template-columns:1fr 1fr;background:#041d48;border:8px solid #ffbe00;border-radius:10px;text-align:center;padding:24px 8px}
 .tablero span{display:block;font-weight:600}.tablero strong{font:800 clamp(72px,12vw,150px)/1 var(--titulo);color:#ffffff;font-variant-numeric:tabular-nums}.tablero div:first-child strong{color:#ffbe00}
-.titulos .ancho{grid-column:span 2}.titulos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.titulos li{background:#fff;border-radius:8px;padding:20px 24px}.titulos b{font:800 clamp(44px,5vw,64px)/1 var(--titulo);color:var(--azul)}.titulos p{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.titulos span{padding:4px 10px;border-radius:5px;background:#e3ecfb;font-weight:600;font-size:16px}.titulos .anual{background:var(--naranja)}
+#club{padding-block:clamp(36px,4.5vw,56px)}#club h2{margin-bottom:14px}
+.titulos{columns:2;column-gap:48px}.titulos li{display:flex;align-items:center;gap:16px;padding:7px 0;border-bottom:1px solid #ecd9b0;break-inside:avoid}.titulos b{flex:none;width:58px;font:800 28px/1 var(--titulo);color:var(--azul)}.titulos p{display:flex;flex-wrap:wrap;gap:5px}.titulos span{padding:2px 8px;border-radius:4px;background:#fff;font-weight:600;font-size:15px}.titulos .anual{background:var(--naranja)}
 .cats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.cats article{background:var(--crema);border-radius:8px;padding:24px}.cats h3{font-size:28px;margin-bottom:28px}.consultar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;background:var(--naranja);border-radius:8px;padding:24px;margin-top:12px}.consultar h3{font-size:28px;margin-bottom:4px}
 .cats article{display:flex;flex-direction:column}.cats b{display:block;padding-top:14px;margin-top:auto!important;font:800 clamp(21px,2.5vw,32px)/1 var(--titulo);color:var(--azul);margin-top:14px}
 .jugadores{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}.jugadores li{background:var(--crema);padding:20px;border-radius:8px}.jugadores b{display:block;font:800 56px/1 var(--titulo);color:var(--azul)}
 .redes{display:grid;gap:12px}.redes a{display:block;background:var(--naranja);color:var(--tinta);border-radius:8px;padding:22px 26px;text-decoration:none;overflow-wrap:anywhere}.redes a:hover{background:#ffbe00}
 .redes b{display:block;font:800 34px/1.1 var(--titulo)}.redes span{font-weight:500}
 footer{background:var(--tinta);color:#ffffff;padding-block:28px;display:flex;flex-wrap:wrap;gap:8px 28px}footer a{margin-left:auto}
-@media(min-width:901px){.titulos li:nth-last-child(-n+2){grid-column:span 2}}
-@media(max-width:900px){.titulos{grid-template-columns:repeat(2,minmax(0,1fr))}.cats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){.cats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(min-width:681px) and (max-width:1000px){.marca{font-size:0;gap:0}.aro{height:66%;right:3vw}}
 @media(max-width:680px){
   html{scroll-padding-top:104px}
@@ -53,7 +53,7 @@ footer{background:var(--tinta);color:#ffffff;padding-block:28px;display:flex;fle
   .paisaje{height:260px}.aro{height:400px;right:50%;transform:translateX(50%);bottom:-60px}
   .dos{grid-template-columns:minmax(0,1fr)}.proximo{grid-template-columns:auto 1fr;gap:8px 18px}.proximo .cond{grid-column:1/-1}
   .fila{grid-template-columns:1fr auto}.fila b{grid-row:1}.fila span:first-child{grid-row:2}
-  .nacional{grid-template-columns:minmax(0,1fr)}.titulos{grid-template-columns:repeat(2,minmax(0,1fr))}.titulos li{padding:16px}
+  .nacional{grid-template-columns:minmax(0,1fr)}.titulos{columns:1}
   .cats article{padding:18px 14px}.cats b{white-space:nowrap}footer a{margin-left:0}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
