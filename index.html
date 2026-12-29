@@ -5,8 +5,14 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Rivadavia Básquet</title>
 <meta name="description" content="Sitio de Rivadavia Básquet, el Naranja del Este mendocino: Superliga de Mendoza, historia, categorías e inscripciones.">
-<meta name="theme-color" content="#f47a20">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23f47a20'/%3E%3Cpath d='M1 16h30M16 1v30M5 5q9 11 0 22M27 5q-9 11 0 22' fill='none' stroke='%232a1410' stroke-width='2'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:title" content="Rivadavia Básquet">
+<meta property="og:description" content="El Naranja del Este mendocino. Superliga, escuelita e historia del club.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lautaroarce651.github.io/rivadavia-basquet/">
+<meta property="og:image" content="https://lautaroarce651.github.io/rivadavia-basquet/compartir.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23ff8200'/%3E%3Cpath d='M1 16h30M16 1v30M5 5q9 11 0 22M27 5q-9 11 0 22' fill='none' stroke='%23014bb8' stroke-width='2'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@700;800&family=Barlow:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="estilos.css">
@@ -14,7 +20,7 @@
 <body>
 <a class="saltar" href="#contenido">Ir al contenido</a>
 <header>
-  <a class="marca" href="#inicio">Rivadavia Básquet</a>
+  <a class="marca" href="#inicio"><img src="logo.webp" alt="" width="745" height="569">Rivadavia Básquet</a>
   <nav aria-label="Principal">
     <a href="#partidos">Partidos</a><a href="#plantel" class="nav-plantel" hidden>Plantel</a><a href="#club">El club</a><a href="#categorias">Categorías</a><a href="#estadio">Estadio</a><a href="#sumate">Sumate</a>
   </nav>
@@ -22,15 +28,16 @@
 
 <main id="contenido">
 <section id="inicio" class="hero">
-  <svg class="paisaje" viewBox="0 0 1440 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+  <div class="sol"></div>
+  <svg class="paisaje" viewBox="0 0 1440 420" preserveAspectRatio="none" aria-hidden="true">
     <defs>
-      <linearGradient id="tierra" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#b4502a"/><stop offset="1" stop-color="#7a2f1d"/></linearGradient>
-      <linearGradient id="lejos" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d9693a"/><stop offset="1" stop-color="#f09050"/></linearGradient>
+      <linearGradient id="tierra" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#01398c"/><stop offset="1" stop-color="#041d48"/></linearGradient>
+      <linearGradient id="lejos" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#4e5094"/><stop offset="1" stop-color="#8a6a92"/></linearGradient>
     </defs>
     <path fill="url(#lejos)" d="M0 190 130 110 220 150 350 45 450 120 540 85 660 165 800 60 900 125 1010 30 1140 130 1250 80 1440 170V300H0Z"/>
-    <path fill="#fff0dc" d="M800 60 758 91 786 87 802 106 822 84 844 89ZM1010 30 960 74 992 68 1008 90 1032 66 1064 71Z"/>
-    <path fill="#a84428" d="M0 235 160 180 300 225 470 160 640 228 800 185 960 232 1120 170 1280 220 1440 185V320H0Z"/>
-    <path fill="#8b3421" d="M160 180 60 215 130 212 110 260H270L230 215ZM470 160 380 195 440 196 400 265H600L540 200ZM1120 170 1030 206 1090 204 1050 270H1240L1190 200Z"/>
+    <path fill="#fff" d="M800 60 758 91 786 87 802 106 822 84 844 89ZM1010 30 960 74 992 68 1008 90 1032 66 1064 71Z"/>
+    <path fill="#014bb8" d="M0 235 160 180 300 225 470 160 640 228 800 185 960 232 1120 170 1280 220 1440 185V320H0Z"/>
+    <path fill="#013a92" d="M160 180 60 215 130 212 110 260H270L230 215ZM470 160 380 195 440 196 400 265H600L540 200ZM1120 170 1030 206 1090 204 1050 270H1240L1190 200Z"/>
     <path fill="url(#tierra)" d="M0 262Q720 236 1440 262V420H0Z"/>
     <g id="vid"></g>
   </svg>
@@ -39,17 +46,17 @@
       <radialGradient id="pel" cx=".68" cy=".28" r=".85"><stop stop-color="#ffae57"/><stop offset=".55" stop-color="#e8601a"/><stop offset="1" stop-color="#a63a12"/></radialGradient>
       <clipPath id="cp"><circle cx="196" cy="82" r="72"/></clipPath>
     </defs>
-    <path fill="#2a1410" d="M186 380h28v240h-28z"/><path fill="#5b3126" d="M206 380h8v240h-8z"/>
-    <path fill="#2a1410" d="M34 168h332v226H34z"/><path fill="#fffaf2" d="M44 178h312v206H44z"/><path fill="#ffe3c4" d="M44 178h150L90 384H44z"/>
-    <path fill="none" stroke="#d9480f" stroke-width="9" d="M136 252h128v92H136z"/>
-    <path fill="none" stroke="#7a2f1d" stroke-width="13" d="M114 366a86 19 0 0 1 172 0"/>
+    <path fill="#062a66" d="M186 380h28v240h-28z"/><path fill="#2f5fb5" d="M206 380h8v240h-8z"/>
+    <path fill="#062a66" d="M34 168h332v226H34z"/><path fill="#ffffff" d="M44 178h312v206H44z"/><path fill="#dfe9fb" d="M44 178h150L90 384H44z"/>
+    <path fill="none" stroke="#ff8200" stroke-width="9" d="M136 252h128v92H136z"/>
+    <path fill="none" stroke="#c75f00" stroke-width="13" d="M114 366a86 19 0 0 1 172 0"/>
     <g fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round"><path d="M116 370 148 412 132 450 158 488M150 382 148 412 176 450 158 488M150 382 188 416 176 450 200 492M200 386 188 416 220 450 200 492M200 386 230 414 220 450 242 488M250 382 230 414 266 450 242 488M284 370 252 412 266 450M250 382 252 412 220 450M116 370 132 450M284 370 266 450"/></g>
-    <path fill="none" stroke="#d9480f" stroke-width="13" stroke-linecap="round" d="M114 366a86 19 0 0 0 172 0"/>
-    <g clip-path="url(#cp)"><circle cx="196" cy="82" r="72" fill="url(#pel)"/><g fill="none" stroke="#2a1410" stroke-width="5"><path d="M120 104Q200 60 272 62M176 8Q190 90 222 156M130 40Q196 74 166 158M236 14Q214 84 272 112"/></g></g>
+    <path fill="none" stroke="#ff8200" stroke-width="13" stroke-linecap="round" d="M114 366a86 19 0 0 0 172 0"/>
+    <g clip-path="url(#cp)"><circle cx="196" cy="82" r="72" fill="url(#pel)"/><g fill="none" stroke="#062a66" stroke-width="5"><path d="M120 104Q200 60 272 62M176 8Q190 90 222 156M130 40Q196 74 166 158M236 14Q214 84 272 112"/></g></g>
   </svg>
   <div class="intro">
-    <h1>Rivadavia Básquet</h1>
-    <p>El Naranja del Este mendocino. Cinco veces campeón provincial, jugamos la Superliga de Mendoza en el Brozovix.</p>
+    <h1><img src="logo.webp" alt="Rivadavia Básquet, Mendoza" width="745" height="569"></h1>
+    <p>El Naranja del Este mendocino. Cinco veces campeón anual de la provincia, jugamos la Superliga de Mendoza en el Brozovix.</p>
     <p class="botones"><a class="boton" href="#sumate">Quiero jugar</a><a class="boton claro" href="#partidos">Ver partidos</a></p>
   </div>
 </section>
@@ -71,14 +78,8 @@
 <section id="plantel" class="banda blanca" hidden><h2>Plantel</h2><ul class="jugadores" id="lista-plantel"></ul></section>
 
 <section id="club" class="banda crema">
-  <h2>Cinco títulos provinciales</h2>
-  <ol class="historia">
-    <li><b>1987</b><p>El primero para el básquet de Rivadavia, con ascenso a la B Nacional.</p></li>
-    <li><b>2011</b><p>Campeón provincial.</p></li>
-    <li><b>2012</b><p>Campeón provincial.</p></li>
-    <li><b>2014</b><p>Campeón provincial.</p></li>
-    <li><b>2024</b><p>Campeón anual de la Superliga: 74-48 a Godoy Cruz en la final, en Junín.</p></li>
-  </ol>
+  <h2>Los títulos del Naranja</h2>
+  <ol class="titulos" id="lista-titulos"></ol>
   <p class="liga">Entre 2017/18 y 2025/26, el Naranja también jugó nueve temporadas de la Liga Argentina, la segunda categoría nacional.</p>
 </section>
 
@@ -96,7 +97,7 @@
       <p>La casa del Naranja está en el Polideportivo Municipal de Rivadavia, Mendoza.</p>
       <p><a class="boton" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Polideportivo+Municipal+Rivadavia+Mendoza">Cómo llegar</a></p>
     </div>
-    <svg viewBox="0 0 560 300" aria-hidden="true"><path fill="#d98a4b" d="M0 0h560v300H0z"/><path fill="#cf7d3e" d="M0 40h560v36H0zM0 112h560v36H0zM0 184h560v36H0zM0 256h560v36H0z"/><path fill="#a63a12" d="M16 100h116v100H16zM428 100h116v100H428z"/><g fill="none" stroke="#fffaf2" stroke-width="5"><path d="M16 16h528v268H16zM280 16v268M16 100h116v100H16M544 100H428v100h116M132 112a38 38 0 0 1 0 76M428 112a38 38 0 0 0 0 76M16 34h54a130 130 0 0 1 0 232H16M544 34h-54a130 130 0 0 0 0 232h54"/><circle cx="280" cy="150" r="42" fill="#a63a12"/><path d="M36 136v28M524 136v28"/></g></svg>
+    <svg viewBox="0 0 560 300" aria-hidden="true"><path fill="#ffc36b" d="M0 0h560v300H0z"/><path fill="#ffb751" d="M0 40h560v36H0zM0 112h560v36H0zM0 184h560v36H0zM0 256h560v36H0z"/><path fill="#014bb8" d="M16 100h116v100H16zM428 100h116v100H428z"/><g fill="none" stroke="#ffffff" stroke-width="5"><path d="M16 16h528v268H16zM280 16v268M16 100h116v100H16M544 100H428v100h116M132 112a38 38 0 0 1 0 76M428 112a38 38 0 0 0 0 76M16 34h54a130 130 0 0 1 0 232H16M544 34h-54a130 130 0 0 0 0 232h54"/><circle cx="280" cy="150" r="42" fill="#014bb8"/><path d="M36 136v28M524 136v28"/></g></svg>
   </div>
 </section>
 

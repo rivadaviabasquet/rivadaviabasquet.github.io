@@ -20,6 +20,19 @@ const DATOS = {
     ],
   },
 
+  // El campeonato "Anual" se destaca en color.
+  titulos: [
+    { anio: 2024, torneos: ["Anual", "Apertura"] },
+    { anio: 2023, torneos: ["Apertura"] },
+    { anio: 2014, torneos: ["Anual", "Clausura"] },
+    { anio: 2013, torneos: ["Súper 8"] },
+    { anio: 2012, torneos: ["Anual", "Apertura", "Clausura", "Liga C"] },
+    { anio: 2011, torneos: ["Anual", "Apertura", "Clausura"] },
+    { anio: 1987, torneos: ["Anual", "Apertura", "Clausura"] },
+    { anio: 1986, torneos: ["Torneo Federativo"] },
+    { anio: 1974, torneos: ["Primera B"] },
+  ],
+
   // Escuelita Naranja de minibásquet. "desde" y "hasta" son los años que se cumplen en la temporada:
   // los años de nacimiento se calculan solos, y desde diciembre se muestra la temporada siguiente.
   categorias: [

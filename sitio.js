@@ -6,7 +6,7 @@ const esc = t => String(t).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
 let vid = "";
 for (let i = -16; i <= 16; i++) {
   const a = 720 + i * 46, b = 720 + i * 150;
-  vid += `<path fill="${i % 2 ? "#5d7a34" : "#6d8a3b"}" d="M${a - 5} 256L${a + 7} 256L${b + 38} 420L${b - 30} 420Z"/><path fill="#3f5a28" d="M${a - 5} 256L${a} 256L${b - 4} 420L${b - 30} 420Z"/>`;
+  vid += `<path fill="${i % 2 ? "#0a56c4" : "#014bb8"}" d="M${a - 5} 256L${a + 7} 256L${b + 38} 420L${b - 30} 420Z"/><path fill="#ff8200" d="M${a - 5} 256L${a} 256L${b - 4} 420L${b - 30} 420Z"/>`;
 }
 $("vid").innerHTML = vid;
 
@@ -31,6 +31,9 @@ $("pie-tablero").textContent = dest.instancia;
 $("tablero").setAttribute("aria-label", `Rivadavia ${dest.nosotros}, ${dest.rival} ${dest.ellos}`);
 $("tablero").innerHTML = [["Rivadavia", dest.nosotros], [dest.rival, dest.ellos]].map(([n, p]) => `<div><span>${esc(n)}</span><strong>${esc(p)}</strong></div>`).join("");
 $("resultados").innerHTML = t.resultados.map(r => `<div class="fila"><span>${esc(r.instancia)}</span><b>${esc(r.rival)}</b><span>${r.nosotros > r.ellos ? "Ganó" : "Perdió"} ${esc(r.nosotros)}-${esc(r.ellos)}</span></div>`).join("");
+
+$("lista-titulos").innerHTML = DATOS.titulos.map(t =>
+  `<li><b>${esc(t.anio)}</b><p>${t.torneos.map(n => `<span${n === "Anual" ? ' class="anual"' : ""}>${esc(n)}</span>`).join("")}</p></li>`).join("");
 
 const [mes, anio] = new Intl.DateTimeFormat("en-US", { ...zona, month: "numeric", year: "numeric" }).format(new Date()).split("/").map(Number);
 const temporada = mes === 12 ? anio + 1 : anio;
