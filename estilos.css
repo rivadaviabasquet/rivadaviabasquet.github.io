@@ -48,8 +48,8 @@ footer{background:var(--tinta);color:#ffffff;padding-block:28px;display:flex;fle
 @media(max-width:900px){.cats,.cats.tres{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(min-width:681px) and (max-width:1000px){.marca{font-size:0;gap:0}.aro{height:66%;right:3vw}}
 @media(max-width:680px){
-  html{scroll-padding-top:104px}
-  header{flex-direction:column;align-items:stretch;gap:0;padding-top:12px}nav{margin-inline:-6px}nav a{padding:12px 6px;font-size:16px}.sol{width:130px;height:130px;left:16%;bottom:150px}
+  html{scroll-padding-top:92px}
+  .marca{font-size:0;gap:0}header{gap:12px;padding-block:4px}nav{flex-wrap:wrap;justify-content:flex-end}nav a{padding:8px 7px;font-size:16px}.sol{width:130px;height:130px;left:16%;bottom:150px}
   .hero{height:auto;min-height:0;padding-bottom:370px}.intro{padding-top:28px}.intro>*,.intro>p:not(.botones),.intro>.lema:not(.botones){max-width:none}
   .paisaje{height:260px}.aro{height:400px;right:50%;transform:translateX(50%);bottom:-60px}
   .dos{grid-template-columns:minmax(0,1fr)}.proximo{grid-template-columns:auto 1fr;gap:8px 18px}.proximo .cond{grid-column:1/-1}
