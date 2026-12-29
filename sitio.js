@@ -21,7 +21,6 @@ $("lista-partidos").innerHTML = juegos.length ? juegos.map((p, i) => i ?
   `<div class="fila"><span>${f(p, { weekday: "short", day: "numeric", month: "short" })}</span><b>${esc(p.rival)}</b><span>${p.hora} h, ${p.local ? "local" : "visitante"}</span></div>` :
   `<div class="proximo"><time datetime="${esc(p.fecha)}">${f(p, { day: "numeric" })}/${f(p, { month: "numeric" })}</time><div><h3>${p.local ? "Rivadavia vs. " + esc(p.rival) : esc(p.rival) + " vs. Rivadavia"}</h3><p>${f(p, { weekday: "long" })}, ${esc(p.hora)} h</p></div><b class="cond">${lugar(p)}</b></div>`
 ).join("") : `<p>La Superliga 2026 ya terminó. Los próximos partidos van a aparecer acá.${DATOS.instagram ? ` Las novedades salen en <a href="https://www.instagram.com/${encodeURIComponent(DATOS.instagram)}/">Instagram</a>.` : ""}</p>`;
-if (!juegos.length) { const b = document.querySelector(".boton.claro"); b.href = "#club"; b.textContent = "Conocé el club"; }
 $("nota-partidos").hidden = !DATOS.partidosDeEjemplo || !juegos.length;
 
 const [ultimo, ...anteriores] = DATOS.ultimos;
