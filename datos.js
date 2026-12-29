@@ -39,7 +39,7 @@ const DATOS = {
   // Escuelita Naranja de minibásquet. "desde" y "hasta" son los años que se cumplen en la temporada:
   // los años de nacimiento se calculan solos, y desde diciembre se muestra la temporada siguiente.
   categorias: [
-    { nombre: "Piojitos", hasta: 6, dias: "Lunes, miércoles y viernes", hora: "17:50 a 18:30" },
+    { nombre: "Piojitos Mixto", hasta: 6, dias: "Lunes, miércoles y viernes", hora: "17:50 a 18:30" },
     { nombre: "Mosquitos", desde: 7, hasta: 8, dias: "Lunes, miércoles y viernes", hora: "18:30 a 19:30" },
     { nombre: "Preminis", desde: 9, hasta: 10, dias: "Lunes, miércoles y viernes", hora: "19:30 a 20:30" },
     { nombre: "Minis", desde: 11, hasta: 12, dias: "Martes, jueves y viernes", hora: "18:30 a 19:45" },
@@ -47,7 +47,7 @@ const DATOS = {
 
   // Femenino. "nota" es opcional y sale debajo de los días.
   femenino: [
-    { nombre: "Piojitos mixto", edades: "4 a 6 años", dias: "Lunes, miércoles y viernes", hora: "17:50 a 18:30" },
+    { nombre: "Piojitos Mixto", edades: "4 a 6 años", dias: "Lunes, miércoles y viernes", hora: "17:50 a 18:30" },
     { nombre: "Pre mini", edades: "6 a 9 años", dias: "Lunes, miércoles y viernes", nota: "Horario de la primera semana", hora: "18:00 a 19:00" },
     { nombre: "Mini", edades: "10 a 11 años", dias: "Lunes, miércoles y viernes", nota: "Horario de la primera semana", hora: "18:00 a 19:00" },
     { nombre: "U13", edades: "12 a 13 años", dias: "Martes, jueves y viernes", hora: "18:30 a 19:30" },
