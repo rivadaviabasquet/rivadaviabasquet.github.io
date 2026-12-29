@@ -14,7 +14,7 @@ const DATOS = {
     { torneo: "Clausura 2026", instancia: "Cuartos de final, juego 2", rival: "Atenas", local: true, nosotros: 70, ellos: 83 },
     { torneo: "Clausura 2026", instancia: "Cuartos de final, juego 1", rival: "Atenas", local: false, nosotros: 71, ellos: 95 },
     { torneo: "Clausura 2026", instancia: "Fecha 22", rival: "Atenas", local: true, nosotros: 63, ellos: 74 },
-    { torneo: "Clausura 2026", instancia: "Fecha 21", rival: "Anzorena", local: false, gano: true },
+    { torneo: "Clausura 2026", instancia: "Fecha 21", rival: "Anzorena", local: false, nosotros: 74, ellos: 60 },
     { torneo: "Clausura 2026", instancia: "Fecha 20", rival: "Municipalidad de Junín", local: true, nosotros: 73, ellos: 69 },
     { torneo: "Clausura 2026", instancia: "Fecha 19", rival: "Obras Mendoza", local: false, nosotros: 82, ellos: 63 },
   ],
