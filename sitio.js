@@ -24,13 +24,16 @@ $("lista-partidos").innerHTML = juegos.length ? juegos.map((p, i) => i ?
 if (!juegos.length) { const b = document.querySelector(".boton.claro"); b.href = "#club"; b.textContent = "Conocé el club"; }
 $("nota-partidos").hidden = !DATOS.partidosDeEjemplo || !juegos.length;
 
-const t = DATOS.temporada, dest = t.destacado;
-$("t-temporada").textContent = t.titulo;
-$("texto-temporada").textContent = t.texto;
-$("pie-tablero").textContent = dest.instancia;
-$("tablero").setAttribute("aria-label", `Rivadavia ${dest.nosotros}, ${dest.rival} ${dest.ellos}`);
-$("tablero").innerHTML = [["Rivadavia", dest.nosotros], [dest.rival, dest.ellos]].map(([n, p]) => `<div><span>${esc(n)}</span><strong>${esc(p)}</strong></div>`).join("");
-$("resultados").innerHTML = t.resultados.map(r => `<div class="fila"><span>${esc(r.instancia)}</span><b>${esc(r.rival)}</b><span>${r.nosotros > r.ellos ? "Ganó" : "Perdió"} ${esc(r.nosotros)}-${esc(r.ellos)}</span></div>`).join("");
+const [ultimo, ...anteriores] = DATOS.ultimos;
+const cancha = p => p.local ? "local" : "visitante";
+const marcador = p => {
+  const gano = p.nosotros === undefined ? p.gano : p.nosotros > p.ellos;
+  return `${gano ? "Ganó" : "Perdió"}${p.nosotros === undefined ? "" : ` ${esc(p.nosotros)}-${esc(p.ellos)}`}`;
+};
+$("texto-ultimo").textContent = `Superliga de Mendoza, ${ultimo.torneo}. ${ultimo.instancia}, de ${cancha(ultimo)}.`;
+$("tablero").setAttribute("aria-label", `Rivadavia ${ultimo.nosotros}, ${ultimo.rival} ${ultimo.ellos}`);
+$("tablero").innerHTML = [["Rivadavia", ultimo.nosotros], [ultimo.rival, ultimo.ellos]].map(([n, p]) => `<div><span>${esc(n)}</span><strong>${esc(p ?? "–")}</strong></div>`).join("");
+$("resultados").innerHTML = anteriores.map(p => `<div class="fila"><span>${esc(p.instancia)}</span><b>${esc(p.rival)}</b><span>${marcador(p)}, ${cancha(p)}</span></div>`).join("");
 
 $("lista-titulos").innerHTML = DATOS.titulos.map(t =>
   `<li${t.torneos.length > 3 ? ' class="ancho"' : ""}><b>${esc(t.anio)}</b><p>${t.torneos.map(n => `<span${n === "Anual" ? ' class="anual"' : ""}>${esc(n)}</span>`).join("")}</p></li>`).join("");

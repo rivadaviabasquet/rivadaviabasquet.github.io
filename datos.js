@@ -8,17 +8,16 @@ const DATOS = {
   // Ejemplo: { fecha: "2027-03-12", hora: "21:30", rival: "Nombre del rival", local: true },
   partidos: [],
 
-  temporada: {
-    titulo: "En la Superliga 2026 le ganamos al campeón",
-    texto: "En el Clausura, el Naranja venció a Godoy Cruz, que terminó llevándose el torneo, y llegó a los cuartos de final, donde quedó eliminado ante Atenas.",
-    // Partido que va en el tablero grande
-    destacado: { rival: "Godoy Cruz", nosotros: 80, ellos: 70, instancia: "Clausura 2026, fecha 4" },
-    resultados: [
-      { instancia: "Fecha 5", rival: "A.C. San Martín", nosotros: 78, ellos: 55 },
-      { instancia: "Cuartos, juego 1", rival: "Atenas", nosotros: 71, ellos: 95 },
-      { instancia: "Cuartos, juego 2", rival: "Atenas", nosotros: 61, ellos: 71 },
-    ],
-  },
+  // Partidos jugados, el más reciente primero: ese va en el tablero grande.
+  // Si no se conoce el marcador, poner gano: true o gano: false en lugar de los puntos.
+  ultimos: [
+    { torneo: "Clausura 2026", instancia: "Cuartos de final, juego 2", rival: "Atenas", local: true, nosotros: 70, ellos: 83 },
+    { torneo: "Clausura 2026", instancia: "Cuartos de final, juego 1", rival: "Atenas", local: false, nosotros: 71, ellos: 95 },
+    { torneo: "Clausura 2026", instancia: "Fecha 22", rival: "Atenas", local: true, nosotros: 63, ellos: 74 },
+    { torneo: "Clausura 2026", instancia: "Fecha 21", rival: "Anzorena", local: false, gano: true },
+    { torneo: "Clausura 2026", instancia: "Fecha 20", rival: "Municipalidad de Junín", local: true, nosotros: 73, ellos: 69 },
+    { torneo: "Clausura 2026", instancia: "Fecha 19", rival: "Obras Mendoza", local: false, nosotros: 82, ellos: 63 },
+  ],
 
   // El campeonato "Anual" se destaca en color.
   titulos: [
