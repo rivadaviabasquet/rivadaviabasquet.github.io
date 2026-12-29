@@ -33,7 +33,7 @@ $("tablero").innerHTML = [["Rivadavia", dest.nosotros], [dest.rival, dest.ellos]
 $("resultados").innerHTML = t.resultados.map(r => `<div class="fila"><span>${esc(r.instancia)}</span><b>${esc(r.rival)}</b><span>${r.nosotros > r.ellos ? "Ganó" : "Perdió"} ${esc(r.nosotros)}-${esc(r.ellos)}</span></div>`).join("");
 
 $("lista-titulos").innerHTML = DATOS.titulos.map(t =>
-  `<li><b>${esc(t.anio)}</b><p>${t.torneos.map(n => `<span${n === "Anual" ? ' class="anual"' : ""}>${esc(n)}</span>`).join("")}</p></li>`).join("");
+  `<li${t.torneos.length > 3 ? ' class="ancho"' : ""}><b>${esc(t.anio)}</b><p>${t.torneos.map(n => `<span${n === "Anual" ? ' class="anual"' : ""}>${esc(n)}</span>`).join("")}</p></li>`).join("");
 
 const [mes, anio] = new Intl.DateTimeFormat("en-US", { ...zona, month: "numeric", year: "numeric" }).format(new Date()).split("/").map(Number);
 const temporada = mes === 12 ? anio + 1 : anio;
