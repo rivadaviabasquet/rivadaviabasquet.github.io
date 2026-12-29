@@ -44,7 +44,7 @@ figure{margin:0}figure img{width:100%;height:auto;border-radius:6px;display:bloc
 .jugadores{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}.jugadores li{background:var(--crema);padding:20px;border-radius:8px}.jugadores b{display:block;font:800 56px/1 var(--titulo);color:var(--azul)}
 .redes{display:grid;gap:12px}.redes a{display:flex;align-items:center;gap:20px;background:var(--naranja);color:var(--tinta);border-radius:8px;padding:22px 26px;text-decoration:none;overflow-wrap:anywhere}.redes a:hover{background:#ffbe00}
 .redes svg{flex:none;width:44px;height:44px}.redes b{display:block;font:800 34px/1.1 var(--titulo)}.redes span{min-width:0;font-weight:500}
-footer{background:var(--tinta);color:#ffffff;padding-block:28px;display:flex;flex-wrap:wrap;gap:8px 28px}footer a{margin-left:auto}footer small{flex-basis:100%;font-size:13px;color:#c3d3ee}footer small a{margin:0;text-decoration:none}footer small a:hover{text-decoration:underline}footer small a::before{content:"|";display:inline-block;margin:0 8px}
+footer{background:var(--tinta);color:#ffffff;padding-block:28px;display:flex;flex-wrap:wrap;gap:8px 28px}footer a{margin-left:auto}footer{align-items:center}.subir{display:grid;place-items:center;width:48px;height:48px;border-radius:8px;background:var(--naranja);color:var(--tinta)}.subir:hover{background:var(--amarillo)}footer small{flex-basis:100%;font-size:13px;color:#c3d3ee}footer small a{margin:0;text-decoration:none}footer small a:hover{text-decoration:underline}footer small a::before{content:"|";display:inline-block;margin:0 8px}
 .cats.tres{grid-template-columns:repeat(3,minmax(0,1fr))}.rama{font-size:clamp(26px,3vw,34px);color:var(--azul);margin-bottom:16px}#femenino{margin-top:clamp(36px,4vw,52px)}
 @media(max-width:1100px){nav a{padding-inline:7px}}
 @media(max-width:900px){.tablero{max-width:300px}.redes a{padding:18px 16px;gap:14px}.redes svg{width:38px;height:38px}nav a{padding-inline:4px;font-size:15px}.cats,.cats.tres{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -57,6 +57,6 @@ footer{background:var(--tinta);color:#ffffff;padding-block:28px;display:flex;fle
   .dos{grid-template-columns:minmax(0,1fr)}.tablero{justify-self:start;max-width:260px}.proximo{grid-template-columns:auto 1fr;gap:8px 18px}.proximo .cond{grid-column:1/-1}
   .fila{grid-template-columns:1fr auto}.fila b{grid-row:1}.fila span:first-child{grid-row:2}
   .nacional{grid-template-columns:minmax(0,1fr)}.titulos{columns:1}
-  .cats article{padding:18px 14px}.cats b{white-space:nowrap}footer a{margin-left:0}footer small a:last-child{display:table}footer small a:last-child::before{content:none}
+  .cats article{padding:18px 14px}.cats b{white-space:nowrap}footer>span,footer small{order:1;flex-basis:100%}footer small a:last-child{display:table}footer small a:last-child::before{content:none}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
