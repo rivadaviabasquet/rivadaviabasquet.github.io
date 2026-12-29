@@ -59,7 +59,8 @@ const DATOS = {
   // { numero: 7, nombre: "Nombre Apellido", puesto: "Base" },
   plantel: [],
 
-  // Contacto. Instagram: solo el usuario. Facebook: la dirección completa de la página.
+  // Contacto. Instagram y TikTok: solo el usuario, sin @ (vacío no se muestra). Facebook: la dirección completa de la página.
   instagram: "rivadaviabasquetoficial",
+  tiktok: "",
   facebook: "https://www.facebook.com/p/Rivadavia-B%C3%A1squet-100061365562170/",
 };
