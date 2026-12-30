@@ -45,9 +45,9 @@ const edades = c => c.desde ? `${c.desde} y ${c.hasta} años` : `Hasta ${c.hasta
 $("lista-categorias").innerHTML = DATOS.categorias.map(c =>
   `<article><h3>${esc(c.nombre)}</h3><p><strong>${edades(c)}</strong></p><p>${nacidos(c)}</p><p>${esc(c.dias)}</p><b>${esc(c.hora)}</b></article>`).join("");
 
-const nacidas = c => c.mixto ? `Nacidos de ${temporada - c.hasta} en adelante` : `Nacidas ${c.hasta - c.desde > 1 ? "entre" : "en"} ${temporada - c.hasta} y ${temporada - c.desde}`;
+const nacidas = c => !c.desde ? nacidos(c) : `Nacidas ${c.hasta - c.desde > 1 ? "entre" : "en"} ${temporada - c.hasta} y ${temporada - c.desde}`;
 $("lista-femenino").innerHTML = DATOS.femenino.map(c =>
-  `<article><h3>${esc(c.nombre)}</h3>${[c.edades && `<strong>${esc(c.edades)}</strong>`, c.desde && `<strong>${c.desde} a ${c.hasta} años</strong>`, c.desde && nacidas(c), esc(c.dias), c.nota && esc(c.nota)].filter(Boolean).map(x => `<p>${x}</p>`).join("")}<b>${esc(c.hora)}</b></article>`).join("");
+  `<article><h3>${esc(c.nombre)}</h3>${[c.edades && `<strong>${esc(c.edades)}</strong>`, c.hasta && `<strong>${c.hasta - c.desde > 1 ? `${c.desde} a ${c.hasta} años` : edades(c)}</strong>`, c.hasta && nacidas(c), esc(c.dias), c.nota && esc(c.nota)].filter(Boolean).map(x => `<p>${x}</p>`).join("")}<b>${esc(c.hora)}</b></article>`).join("");
 
 if (DATOS.plantel.length) {
   $("plantel").hidden = document.querySelector(".nav-plantel").hidden = false;
