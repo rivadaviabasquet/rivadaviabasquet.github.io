@@ -50,7 +50,7 @@ const DATOS = {
     { nombre: "Piojitos Mixto", hasta: 6, dias: "Lunes, miércoles y viernes", hora: "17:50 a 18:30" },
     { nombre: "Preminis", desde: 7, hasta: 10, dias: "Lunes, miércoles y viernes", nota: "Horario de la primera semana", hora: "18:00 a 19:00" },
     { nombre: "Minis", desde: 11, hasta: 12, dias: "Lunes, miércoles y viernes", nota: "Horario de la primera semana", hora: "18:00 a 19:00" },
-    { nombre: "U13", edades: "12 a 13 años", dias: "Martes, jueves y viernes", hora: "18:30 a 19:30" },
+    { nombre: "U13", dias: "Martes, jueves y viernes", hora: "18:30 a 19:30" },
     { nombre: "U15", dias: "Martes, jueves y viernes", hora: "19:30 a 20:30" },
     { nombre: "U17", dias: "Martes, jueves y viernes", hora: "20:30 a 21:30" },
   ],
