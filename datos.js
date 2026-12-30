@@ -45,14 +45,14 @@ const DATOS = {
     { nombre: "Minis", desde: 11, hasta: 12, dias: "Martes, jueves y viernes", hora: "18:30 a 19:45" },
   ],
 
-  // Femenino. "desde" y "hasta" son las edades; los años de nacimiento se calculan solos. "nota" es opcional y sale debajo de los días.
+  // Femenino. Con "desde" y "hasta" (edades) se calculan solos los años de nacimiento; con "edades" sale solo ese texto. "nota" es opcional y sale debajo de los días.
   femenino: [
     { nombre: "Piojitos Mixto", desde: 4, hasta: 6, mixto: true, dias: "Lunes, miércoles y viernes", hora: "17:50 a 18:30" },
-    { nombre: "Preminis", desde: 6, hasta: 9, dias: "Lunes, miércoles y viernes", nota: "Horario de la primera semana", hora: "18:00 a 19:00" },
+    { nombre: "Preminis", desde: 7, hasta: 9, dias: "Lunes, miércoles y viernes", nota: "Horario de la primera semana", hora: "18:00 a 19:00" },
     { nombre: "Minis", desde: 10, hasta: 11, dias: "Lunes, miércoles y viernes", nota: "Horario de la primera semana", hora: "18:00 a 19:00" },
-    { nombre: "U13", desde: 12, hasta: 13, dias: "Martes, jueves y viernes", hora: "18:30 a 19:30" },
-    { nombre: "U15", desde: 14, hasta: 15, dias: "Martes, jueves y viernes", hora: "19:30 a 20:30" },
-    { nombre: "U17", desde: 16, hasta: 17, dias: "Martes, jueves y viernes", hora: "20:30 a 21:30" },
+    { nombre: "U13", edades: "12 a 13 años", dias: "Martes, jueves y viernes", hora: "18:30 a 19:30" },
+    { nombre: "U15", dias: "Martes, jueves y viernes", hora: "19:30 a 20:30" },
+    { nombre: "U17", dias: "Martes, jueves y viernes", hora: "20:30 a 21:30" },
   ],
 
   // Con jugadores cargados aparece la sección Plantel. Ejemplo:
